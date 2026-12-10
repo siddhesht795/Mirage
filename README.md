@@ -173,5 +173,3 @@ npm.cmd run build
 - Mood analysis runs in a bounded background queue. Points can appear after the reply, and an in-flight task may be lost on restart.
 - Relevant past messages can be retrieved from the signed-in account’s ChromaDB memory and sent as context to Groq. The emotion classifier runs locally, while chat, transcription, and speech synthesis rely on their configured services.
 - Reminders appear in the app. There is no push notification delivery while it is closed.
-
-Documentation structure inspired by [Wait, Why?](https://github.com/SagarSawlani/Wait-Why).
