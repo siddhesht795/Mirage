@@ -119,9 +119,11 @@ Replace `MONGODB_URI` with your Atlas connection string if you use Atlas. The **
 
 ```powershell
 py -3.12 -m venv venv
-.\venv\Scripts\python.exe -m pip install -r requirements.windows.lock.txt
-.\venv\Scripts\python.exe scripts/setup_emotion_model.py
-.\start-backend.ps1
+venv/Scripts/activate
+pip install -r requirements.txt
+py scripts/setup_emotion_model.py
+cd backend
+uvicorn main:app --reload --port 8000
 ```
 
 The setup script downloads the local emotion model once. MiniLM embeddings can also download on first use. Once dependencies and models are in place, run just `.\start-backend.ps1` on subsequent starts. API docs are at [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs).
@@ -132,8 +134,8 @@ Open another PowerShell terminal at the project root:
 
 ```powershell
 cd frontend
-npm.cmd ci
-npm.cmd run dev
+npm i
+npm run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) and register. If the UI cannot reach the API, verify both services are running on the listed ports. If sign-in fails, check the MongoDB URI and connectivity.
