@@ -1,0 +1,57 @@
+# Local configuration and credentials
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python environments, bytecode, and tool output
+venv/
+.venv/
+.venv[0-9]*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+
+# Node dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+coverage/
+
+# Local conversation data, downloaded models, and runtime output
+chroma_memory/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+/models/emotion/
+.cache/
+.runtime/
+logs/
+*.log
+
+# Local editor and tool state
+/.gemini/
+/.impeccable/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

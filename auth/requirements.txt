@@ -1,0 +1,6 @@
+bson
+motor
+dotenv
+pydantic
+bcrypt
+python-jose

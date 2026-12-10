@@ -1,0 +1,12 @@
+bson
+motor
+dotenv
+pydantic
+bcrypt
+python-jose
+fastapi
+uvicorn
+langchain
+sentence-transformers
+mediapipe
+# Add any other dependencies from backend and ai_backend here

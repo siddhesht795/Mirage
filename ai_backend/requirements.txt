@@ -1,0 +1,11 @@
+langchain-community
+langchain-chroma
+fastapi
+sentence-transformers
+groq>=1.7.0
+elevenlabs
+langchain-huggingface
+# Local quantized emotion inference
+onnxruntime
+tokenizers
+langid==1.1.6
